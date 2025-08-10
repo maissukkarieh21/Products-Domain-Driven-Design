@@ -1,0 +1,11 @@
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\bin\Debug\net6.0\ProductsProject.Domain.deps.json
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\bin\Debug\net6.0\ProductsProject.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\bin\Debug\net6.0\ProductsProject.Domain.pdb
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ProductsProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ProductsProject.Domain.AssemblyInfoInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ProductsProject.Domain.AssemblyInfo.cs
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ProductsProject.Domain.csproj.CoreCompileInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ProductsProject.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\refint\ProductsProject.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ProductsProject.Domain.pdb
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Domain\obj\Debug\net6.0\ref\ProductsProject.Domain.dll

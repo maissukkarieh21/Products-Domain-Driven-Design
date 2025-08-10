@@ -1,0 +1,17 @@
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Infrastructure.deps.json
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Infrastructure.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Infrastructure.pdb
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Application.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Application.pdb
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\bin\Debug\net6.0\ProductsProject.Domain.pdb
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.AssemblyInfo.cs
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.csproj.CopyComplete
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\refint\ProductsProject.Infrastructure.dll
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ProductsProject.Infrastructure.pdb
+C:\Users\m.sukkarieh.ext\source\repos\ProductsProject.API\ProductsProject.Infrastructure\obj\Debug\net6.0\ref\ProductsProject.Infrastructure.dll

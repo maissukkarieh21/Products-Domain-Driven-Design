@@ -1,0 +1,290 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.API\\ProductsProject.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.API\\ProductsProject.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.API\\ProductsProject.API.csproj",
+        "projectName": "ProductsProject.API",
+        "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.API\\ProductsProject.API.csproj",
+        "packagesPath": "C:\\Users\\m.sukkarieh.ext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\m.sukkarieh.ext\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Users\\m.sukkarieh.ext\\source\\repos\\CustomerExperience.Packages\\CustomerExperience.Packages\\bin\\Debug": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj": {
+                "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj"
+              },
+              "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Infrastructure\\ProductsProject.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Infrastructure\\ProductsProject.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.14, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj",
+        "projectName": "ProductsProject.Application",
+        "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj",
+        "packagesPath": "C:\\Users\\m.sukkarieh.ext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\m.sukkarieh.ext\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Users\\m.sukkarieh.ext\\source\\repos\\CustomerExperience.Packages\\CustomerExperience.Packages\\bin\\Debug": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Domain\\ProductsProject.Domain.csproj": {
+                "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Domain\\ProductsProject.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Mapster": {
+              "target": "Package",
+              "version": "[7.4.0, )"
+            },
+            "Mapster.DependencyInjection": {
+              "target": "Package",
+              "version": "[1.0.1, )"
+            },
+            "Mapster.EFCore": {
+              "target": "Package",
+              "version": "[5.1.1, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Domain\\ProductsProject.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Domain\\ProductsProject.Domain.csproj",
+        "projectName": "ProductsProject.Domain",
+        "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Domain\\ProductsProject.Domain.csproj",
+        "packagesPath": "C:\\Users\\m.sukkarieh.ext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\m.sukkarieh.ext\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Users\\m.sukkarieh.ext\\source\\repos\\CustomerExperience.Packages\\CustomerExperience.Packages\\bin\\Debug": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Infrastructure\\ProductsProject.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Infrastructure\\ProductsProject.Infrastructure.csproj",
+        "projectName": "ProductsProject.Infrastructure",
+        "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Infrastructure\\ProductsProject.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\m.sukkarieh.ext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\m.sukkarieh.ext\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Users\\m.sukkarieh.ext\\source\\repos\\CustomerExperience.Packages\\CustomerExperience.Packages\\bin\\Debug": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj": {
+                "projectPath": "C:\\Users\\m.sukkarieh.ext\\source\\repos\\ProductsProject.API\\ProductsProject.Application\\ProductsProject.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[7.0.11, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL.Design": {
+              "target": "Package",
+              "version": "[1.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
